@@ -45,7 +45,7 @@ cd <your-project-folder>
 
 Use Docker Compose to build the application's Docker image and start the container. The --build flag is only necessary the first time you run it or after making changes to the Dockerfile or requirements.txt.
 
-docker-compose up --build
+    docker-compose up --build
 
 The application will start, and you will see the server logs in your terminal.
 💻 Usage
@@ -67,14 +67,14 @@ API Endpoints
 
 A brief overview of the key files in this project:
 
-/
-├── .dockerignore       # Specifies files to exclude from the Docker image
-├── Dockerfile          # Instructions to build the FastAPI application image
-├── docker-compose.yml  # Defines and runs the multi-container Docker application
-├── requirements.txt    # Lists the Python dependencies for the project
-├── main.py             # The main FastAPI application file with API endpoints
-├── database.py         # SQLAlchemy database setup and configuration
-├── models.py           # Defines the database table schema
-├── scheduler.py        # Logic for the background job that publishes posts
-└── uploads/            # Directory where uploaded images are stored
-
+    /
+    ├── .dockerignore       # Specifies files to exclude from the Docker image
+    ├── Dockerfile          # Instructions to build the FastAPI application image
+    ├── docker-compose.yml  # Defines and runs the multi-container Docker application
+    ├── requirements.txt    # Lists the Python dependencies for the project
+    ├── main.py             # The main FastAPI application file with API endpoints
+    ├── database.py         # SQLAlchemy database setup and configuration
+    ├── models.py           # Defines the database table schema
+    ├── scheduler.py        # Logic for the background job that publishes posts
+    └── uploads/            # Directory where uploaded images are stored
+    
