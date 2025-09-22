@@ -1,0 +1,4 @@
+__pycache__/
+venv/
+social_posts.db
+*.pyc

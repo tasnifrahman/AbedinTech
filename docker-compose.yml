@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  backend:
+    build: .  # Build the image from the Dockerfile in the current directory
+    ports:
+      - "8000:8000" # Map host port 8000 to container port 8000
+    volumes:
+      - .:/app  # Mounts your entire project folder into the container
